@@ -10,9 +10,11 @@ jobs:
       - name: Unpack project archive
         run: |
           set -e
-          unzip -o shams-ai-org.zip -d /tmp/src
+          Z=$(ls *shams-ai-org.zip | head -1)
+          echo "archive: $Z"
+          unzip -o "$Z" -d /tmp/src
           cp -r /tmp/src/shams-ai-org/. .
-          rm -f shams-ai-org.zip
+          rm -f *shams-ai-org.zip
           rm -rf .github/workflows/.github
           rm -f .github/workflows/ci.yml .github/workflows/agents.yml .github/workflows/kill-switch.yml .github/workflows/approve.yml
           find . -name '__pycache__' -prune -exec rm -rf {} +
