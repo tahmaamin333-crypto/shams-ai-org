@@ -1,0 +1,28 @@
+name: Kill switch
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'on = stop everything, off = resume'
+        required: true
+        type: choice
+        options: [on, off]
+permissions:
+  contents: write
+jobs:
+  toggle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toggle state/KILL_SWITCH
+        run: |
+          if [ "${{ inputs.action }}" = "on" ]; then
+            date -u +"stopped by ${{ github.actor }} at %FT%TZ" > state/KILL_SWITCH
+          else
+            rm -f state/KILL_SWITCH
+          fi
+          git config user.name "shams-ai-org"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A state
+          git diff --cached --quiet || git commit -m "kill switch ${{ inputs.action }} by ${{ github.actor }}"
+          git push
