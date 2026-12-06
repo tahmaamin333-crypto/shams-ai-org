@@ -1,0 +1,36 @@
+name: Approve or reject a request
+on:
+  workflow_dispatch:
+    inputs:
+      approval_id:
+        description: 'e.g. A-3'
+        required: true
+      decision:
+        type: choice
+        options: [approved, rejected]
+        required: true
+permissions:
+  contents: write
+jobs:
+  decide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record decision
+        run: |
+          python - <<'PY'
+          import json, time
+          p = "state/approvals.json"
+          a = json.load(open(p))
+          hit = [x for x in a if x["id"] == "${{ inputs.approval_id }}"]
+          assert hit, "approval id not found"
+          hit[0]["status"] = "${{ inputs.decision }}"
+          hit[0]["decided_by"] = "${{ github.actor }}"
+          hit[0]["decided_at"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+          json.dump(a, open(p, "w"), ensure_ascii=False, indent=2)
+          PY
+          git config user.name "shams-ai-org"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          git commit -m "approval ${{ inputs.approval_id }} ${{ inputs.decision }} by ${{ github.actor }}"
+          git push
