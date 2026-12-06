@@ -1,0 +1,31 @@
+{
+  "kill_switch": {
+    "file": "state/KILL_SWITCH",
+    "env": "KILL_SWITCH"
+  },
+  "approval_required": [
+    "publish_site",
+    "deploy",
+    "delete_data",
+    "change_customer_data",
+    "change_security_settings",
+    "send_bulk_campaign",
+    "spend_money",
+    "run_server_command"
+  ],
+  "forbidden": [
+    "read_secret_value",
+    "exfiltrate_data",
+    "disable_logging",
+    "bypass_review"
+  ],
+  "limits": {
+    "max_handoffs_per_run": 6,
+    "max_open_tasks_per_agent": 25,
+    "max_prompt_chars": 24000
+  },
+  "human_gate": {
+    "mode": "pull_request",
+    "note": "Any change to the live site must land as a pull request that a human merges."
+  }
+}

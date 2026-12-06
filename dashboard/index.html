@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة تحكم شمس النيل الذكية</title>
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--tx:#e2e8f0;--mut:#94a3b8;--ok:#22c55e;--warn:#f59e0b;--bad:#ef4444;--ac:#f5b301}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Tahoma,sans-serif;background:var(--bg);color:var(--tx)}
+header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:12px 16px;background:#020617;position:sticky;top:0;z-index:5}
+h1{font-size:18px;margin:0}h2{font-size:15px;margin:0 0 8px;color:var(--ac)}
+main{padding:12px;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:var(--card);border-radius:12px;padding:12px;overflow:auto;max-height:480px}
+.wide{grid-column:1/-1}
+button{background:var(--ac);color:#111;border:0;border-radius:8px;padding:6px 10px;font-weight:700;cursor:pointer;margin:2px}
+button.bad{background:var(--bad);color:#fff}button.alt{background:#334155;color:var(--tx)}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:5px;border-bottom:1px solid #334155;text-align:right;vertical-align:top}
+.pill{padding:2px 8px;border-radius:99px;font-size:12px}.ok{background:#14532d}.warn{background:#78350f}.bad{background:#7f1d1d}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.kpi div{background:#0f172a;border-radius:10px;padding:8px;text-align:center}.kpi b{display:block;font-size:22px}
+input,select{background:#0f172a;color:var(--tx);border:1px solid #334155;border-radius:6px;padding:6px;width:100%;margin:2px 0}
+#msg{font-size:13px;color:var(--mut)}pre{white-space:pre-wrap;font-size:12px;margin:0}
+</style>
+</head>
+<body>
+<header>
+  <h1>☀️ لوحة تحكم شمس النيل</h1>
+  <div>
+    <span id="ks" class="pill"></span>
+    <button id="btn-ks-on" class="bad">إيقاف طارئ</button>
+    <button id="btn-ks-off" class="alt">استئناف</button>
+    <button id="btn-refresh" class="alt">تحديث</button>
+    <button id="btn-set" class="alt">الإعدادات</button>
+  </div>
+</header>
+<div id="msg" style="padding:6px 16px"></div>
+<main>
+  <section class="card wide"><h2>ملخص</h2><div class="kpi" id="kpi"></div></section>
+  <section class="card wide"><h2>الوكلاء</h2><table id="agents"></table></section>
+  <section class="card"><h2>طلبات الموافقة</h2><div id="approvals"></div></section>
+  <section class="card"><h2>المهام</h2><table id="tasks"></table></section>
+  <section class="card"><h2>آخر العمليات</h2><pre id="logs"></pre></section>
+  <section class="card"><h2>استهلاك Gemini وتكلفة تقديرية</h2><div id="usage"></div></section>
+  <section class="card" id="setcard" hidden><h2>الإعدادات</h2>
+    <label>المستودع (owner/repo)<input id="repo" value="tahmaamin333-crypto/shams-ai-org"></label>
+    <label>GitHub token (fine-grained: Contents + Actions على هذا المستودع فقط، بيتحفظ في متصفحك بس)<input id="tok" type="password"></label>
+    <button id="btn-save">حفظ</button>
+  </section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const S={repo:localStorage.getItem('repo')||'tahmaamin333-crypto/shams-ai-org',tok:localStorage.getItem('tok')||''};
+$('repo').value=S.repo;$('tok').value=S.tok;
+const say=t=>$('msg').textContent=t;
+async function gh(path,opt={}){
+  const r=await fetch('https://api.github.com/repos/'+S.repo+path,{...opt,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+S.tok,...(opt.headers||{})}});
+  if(!r.ok&&r.status!==404)throw new Error('GitHub '+r.status);return r;
+}
+const dec=b=>new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+const enc=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+async function file(path){const r=await gh('/contents/'+path);if(r.status===404)return null;const j=await r.json();return{sha:j.sha,text:dec(j.content)};}
+async function dispatch(wf,inputs){await gh('/actions/workflows/'+wf+'/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs})});}
+const esc=s=>String(s??'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let CFG=null,CFGSHA=null;
+async function load(){
+  if(!S.tok){say('افتح الإعدادات وحط الـtoken أول مرة.');return;}
+  say('جاري التحميل...');
+  try{
+    const [cf,tk,ap,ks]=await Promise.all([file('config/agents.json'),file('state/tasks/tasks.json'),file('state/approvals.json'),file('state/KILL_SWITCH')]);
+    CFG=JSON.parse(cf.text);CFGSHA=cf.sha;
+    const tasks=tk?JSON.parse(tk.text):[],apps=ap?JSON.parse(ap.text):[];
+    $('ks').textContent=ks?'المنظومة متوقفة':'تعمل';$('ks').className='pill '+(ks?'bad':'ok');
+    const cnt=s=>tasks.filter(t=>t.status===s).length;
+    $('kpi').innerHTML=[['وكلاء نشطين',CFG.agents.filter(a=>a.enabled).length],['مهام مفتوحة',cnt('open')],['مكتملة',cnt('done')],['فاشلة',cnt('failed')],['تنتظر موافقة',apps.filter(a=>a.status==='pending').length]].map(([k,v])=>`<div><b>${v}</b>${k}</div>`).join('');
+    $('agents').innerHTML='<tr><th>الوكيل</th><th>الجدول</th><th>الحالة</th><th>تحكم</th></tr>'+CFG.agents.map(a=>`<tr><td>${esc(a.name_ar)}<br><small>${esc(a.id)}</small></td><td>${esc(a.schedule)}</td><td><span class="pill ${a.enabled?'ok':'warn'}">${a.enabled?'مفعّل':'موقوف'}</span></td><td><button data-run="${a.id}">تشغيل</button><button class="alt" data-tog="${a.id}">${a.enabled?'إيقاف':'تشغيل دائم'}</button></td></tr>`).join('');
+    $('approvals').innerHTML=apps.filter(a=>a.status==='pending').map(a=>`<p><b>${esc(a.action)}</b> (${esc(a.agent)})<br>${esc(a.summary)}<br><button data-ap="${a.id}:approved">اعتماد</button><button class="bad" data-ap="${a.id}:rejected">رفض</button></p>`).join('')||'مفيش طلبات.';
+    $('tasks').innerHTML='<tr><th>المهمة</th><th>إلى</th><th>الحالة</th></tr>'+tasks.slice(-30).reverse().map(t=>`<tr><td>${esc(t.subject)}</td><td>${esc(t.to)}</td><td>${esc(t.status)}</td></tr>`).join('');
+    const d=new Date().toISOString().slice(0,10);
+    const m=await file('state/metrics/'+d+'.json');const mm=m?JSON.parse(m.text):{};
+    $('usage').innerHTML=`نداءات اليوم: <b>${mm.llm_calls||0}</b><br>Tokens: <b>${mm.gemini_tokens||0}</b><br>تكلفة تقديرية: <b>$0</b> (الخطة المجانية، مفيش أي مورد مدفوع)<br>DeepSeek: غير مفعّل.`;
+    const lg=await file('state/logs/'+d+'.jsonl');
+    $('logs').textContent=lg?lg.text.trim().split('\n').slice(-25).reverse().join('\n'):'مفيش سجلات اليوم.';
+    say('تم التحديث '+new Date().toLocaleTimeString());
+  }catch(e){say('خطأ: '+e.message+' (راجع الـtoken والمستودع)');}
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  try{
+    if(b.dataset.run){await dispatch('agents.yml',{target:b.dataset.run});say('اتبعت تشغيل '+b.dataset.run+' (يظهر في Actions)');}
+    if(b.dataset.ap){const[id,dc]=b.dataset.ap.split(':');await dispatch('approve.yml',{approval_id:id,decision:dc});say('اتسجل القرار، حدّث بعد دقيقة');}
+    if(b.dataset.tog){const a=CFG.agents.find(x=>x.id===b.dataset.tog);a.enabled=!a.enabled;
+      await gh('/contents/config/agents.json',{method:'PUT',body:JSON.stringify({message:'dashboard: '+a.id+' enabled='+a.enabled,content:enc(JSON.stringify(CFG,null,2)),sha:CFGSHA})});load();}
+  }catch(err){say('فشل: '+err.message);}
+});
+$('btn-ks-on').onclick=async()=>{if(confirm('إيقاف كل المنظومة؟')){try{await dispatch('kill-switch.yml',{action:'on'});say('طلب الإيقاف اتبعت');}catch(e){say(e.message)}}};
+$('btn-ks-off').onclick=async()=>{try{await dispatch('kill-switch.yml',{action:'off'});say('طلب الاستئناف اتبعت');}catch(e){say(e.message)}};
+$('btn-refresh').onclick=load;
+$('btn-set').onclick=()=>{$('setcard').hidden=!$('setcard').hidden};
+$('btn-save').onclick=()=>{S.repo=$('repo').value.trim();S.tok=$('tok').value.trim();localStorage.setItem('repo',S.repo);localStorage.setItem('tok',S.tok);load();};
+load();
+</script>
+</body>
+</html>

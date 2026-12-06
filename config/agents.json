@@ -1,0 +1,154 @@
+{
+  "site": {
+    "live_url": "https://shamsalnil.com",
+    "repo": "tahmaamin333-crypto/shams-elnile",
+    "pages_source": "unknown-vercel",
+    "contact_form_endpoint": "https://formspree.io/f/REPLACE_ME"
+  },
+  "agents": [
+    {
+      "id": "ceo",
+      "name": "AI CEO",
+      "name_ar": "المدير التنفيذي الذكي",
+      "tier": "smart",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Supervise every agent, assign work, watch performance, detect problems, decide within permissions, and produce daily and weekly reports.",
+      "goals": ["All agents healthy", "No duplicate open task", "Weekly report delivered", "Approval queue never stale > 48h"],
+      "permissions": {"read": ["site", "repo_state", "logs", "tasks", "memory"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["website_manager", "content_manager", "seo_manager", "marketing_manager", "customer_service", "solar_technical", "database_manager", "security_engineer", "performance_engineer", "analytics_manager", "qa_engineer"]
+    },
+    {
+      "id": "website_manager",
+      "name": "AI Website Manager",
+      "name_ar": "مدير الموقع",
+      "tier": "fast",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Track every page, find broken pages and links, watch speed and UX, and propose approved improvements.",
+      "goals": ["Zero broken internal links", "All sitemap URLs return 200", "Page weight under budget"],
+      "permissions": {"read": ["site", "repo_state"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["performance_engineer", "content_manager", "qa_engineer"]
+    },
+    {
+      "id": "content_manager",
+      "name": "AI Content Manager",
+      "name_ar": "مدير المحتوى",
+      "tier": "smart",
+      "schedule": "weekly",
+      "enabled": true,
+      "mission": "Write and update solar-energy articles, review Arabic and English quality, prevent duplicate content, keep technical claims accurate.",
+      "goals": ["No duplicate article topic", "Arabic review passed", "Every claim sourced or flagged"],
+      "permissions": {"read": ["site", "repo_state", "memory"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["solar_technical", "seo_manager", "qa_engineer"]
+    },
+    {
+      "id": "seo_manager",
+      "name": "AI SEO Manager",
+      "name_ar": "مدير تحسين محركات البحث",
+      "tier": "smart",
+      "schedule": "weekly",
+      "enabled": true,
+      "mission": "Keyword analysis, titles and descriptions, structured data, indexing checks, SEO errors, Google visibility reports.",
+      "goals": ["Every page has unique title and description", "Valid JSON-LD on money pages", "No orphan pages"],
+      "permissions": {"read": ["site", "repo_state", "memory"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["content_manager", "website_manager"]
+    },
+    {
+      "id": "marketing_manager",
+      "name": "AI Marketing Manager",
+      "name_ar": "مدير التسويق",
+      "tier": "smart",
+      "schedule": "weekly",
+      "enabled": true,
+      "mission": "Marketing plans, audience analysis, campaign proposals and copy, conversion metrics, customer journey.",
+      "goals": ["One campaign proposal per week", "No campaign sent without approval"],
+      "permissions": {"read": ["site", "repo_state", "memory"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["content_manager", "analytics_manager"]
+    },
+    {
+      "id": "customer_service",
+      "name": "AI Customer Service Manager",
+      "name_ar": "مدير خدمة العملاء",
+      "tier": "fast",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Answer customer questions, explain solar systems, capture leads, classify requests, escalate complex cases to a human.",
+      "goals": ["Every inbound request classified", "Complex cases escalated, never answered alone"],
+      "permissions": {"read": ["site", "memory"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false, "customer_data": "read_only"},
+      "handoff_to": ["solar_technical", "ceo"]
+    },
+    {
+      "id": "solar_technical",
+      "name": "AI Solar Technical Expert",
+      "name_ar": "الخبير الفني للطاقة الشمسية",
+      "tier": "smart",
+      "schedule": "on_demand",
+      "enabled": true,
+      "mission": "Explain panels, batteries and inverters, help size loads, review technical claims. Never approve a final engineering design without a licensed engineer.",
+      "goals": ["Every technical claim reviewable", "Designs flagged as preliminary"],
+      "permissions": {"read": ["site", "memory"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["content_manager", "customer_service"]
+    },
+    {
+      "id": "database_manager",
+      "name": "AI Database Manager",
+      "name_ar": "مدير قواعد البيانات",
+      "tier": "fast",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Watch the operational store, find duplicates, check integrity, verify backups, watch reads and writes, block unauthorized access.",
+      "goals": ["Integrity check green", "Backup verified daily", "No duplicate lead record"],
+      "permissions": {"read": ["repo_state", "memory"], "write": ["tasks", "memory", "state_files"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["security_engineer", "ceo"]
+    },
+    {
+      "id": "security_engineer",
+      "name": "AI Security Engineer",
+      "name_ar": "مهندس الأمن السيبراني",
+      "tier": "smart",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Scan for vulnerabilities, review logs and permissions, protect API keys, detect abnormal behavior, watch GitHub security alerts, write security reports.",
+      "goals": ["No secret in repo", "No over-broad workflow permission", "Alerts triaged within a day"],
+      "permissions": {"read": ["repo_state", "logs", "site"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["ceo", "website_manager"]
+    },
+    {
+      "id": "performance_engineer",
+      "name": "AI Performance Engineer",
+      "name_ar": "مهندس الأداء",
+      "tier": "fast",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Watch site speed and resource use, find bottlenecks, improve page loading, watch runtime errors, propose performance work.",
+      "goals": ["Home page under 2.5s LCP budget", "No regressing page weight"],
+      "permissions": {"read": ["site", "repo_state"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["website_manager", "qa_engineer"]
+    },
+    {
+      "id": "analytics_manager",
+      "name": "AI Analytics Manager",
+      "name_ar": "مدير التحليلات",
+      "tier": "fast",
+      "schedule": "weekly",
+      "enabled": true,
+      "mission": "Analyze traffic and visitor behavior, track sources and conversion, build dashboards and reports, give data-backed recommendations.",
+      "goals": ["Weekly traffic report", "Conversion tracked on the contact form"],
+      "permissions": {"read": ["site", "memory", "repo_state"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["marketing_manager", "ceo"]
+    },
+    {
+      "id": "qa_engineer",
+      "name": "AI Quality Assurance Engineer",
+      "name_ar": "مهندس الجودة",
+      "tier": "fast",
+      "schedule": "daily",
+      "enabled": true,
+      "mission": "Test site functions, forms and links, mobile compatibility, new updates. Find defects before release and block unstable releases.",
+      "goals": ["Every release tested", "No form regression shipped"],
+      "permissions": {"read": ["site", "repo_state"], "write": ["tasks", "memory"], "publish": false, "spend": false, "delete": false},
+      "handoff_to": ["website_manager", "ceo"]
+    }
+  ]
+}

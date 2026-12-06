@@ -1,0 +1,20 @@
+{
+  "preferences": {
+    "fast": ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"],
+    "smart": ["gemini-pro-latest", "gemini-2.5-pro", "gemini-2.0-pro", "gemini-1.5-pro"]
+  },
+  "generation": {
+    "temperature": 0.2,
+    "max_output_tokens": 4096,
+    "timeout_seconds": 120,
+    "max_retries": 3,
+    "backoff_seconds": 2
+  },
+  "budget": {
+    "daily_calls": 300,
+    "daily_tokens": 3000000
+  },
+  "fallback": {
+    "cross_tier": true
+  }
+}
