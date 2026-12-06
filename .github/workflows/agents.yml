@@ -1,0 +1,45 @@
+name: Run agents
+on:
+  schedule:
+    - cron: '0 5 * * *'
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'agent id, all, due:daily or due:weekly'
+        required: true
+        default: 'due:daily'
+concurrency:
+  group: agents
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Kill switch repo variable
+        run: echo "KILL_SWITCH=${{ vars.KILL_SWITCH }}" >> "$GITHUB_ENV"
+      - name: Pick target
+        id: t
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then T="${{ inputs.target }}";
+          elif [ "${{ github.event.schedule }}" = "0 6 * * 1" ]; then T="due:weekly";
+          else T="due:daily"; fi
+          echo "target=$T" >> "$GITHUB_OUTPUT"
+      - name: Run agents
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/run_agent.py "${{ steps.t.outputs.target }}" | tee run.json
+      - name: Commit state
+        run: |
+          git config user.name "shams-ai-org"
+          git config user.email "actions@users.noreply.github.com"
+          git add state
+          git diff --cached --quiet || git commit -m "state: ${{ steps.t.outputs.target }} $(date -u +%F)"
+          git push
