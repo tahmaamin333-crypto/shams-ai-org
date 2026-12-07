@@ -1,0 +1,115 @@
+[
+  {
+    "id": "T-9e6f79190f76-1796601373",
+    "key": "9e6f79190f76",
+    "to": "ceo",
+    "from": "customer_service",
+    "kind": "handoff",
+    "subject": "عطل في استقبال طلبات العملاء عبر النموذج الرئيسي",
+    "payload": {
+      "detail": "تم رصد نقطة نهاية معطلة (https://formspree.io/f/REPLACE_ME) في نموذج التواصل بالصفحة الرئيسية، مما يعيق التقاط العملاء المحتملين (Lead Capture) بالكامل.",
+      "evidence_from": "customer_service"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-06T23:56:13Z",
+    "updated": "2026-12-07T00:05:48Z",
+    "result": {
+      "summary": "رصد خلل حرج في نموذج التواصل بالصفحة الرئيسية نتيجة وجود نقطة نهاية غير مهيأة تمنع استقبال طلبات العملاء بالكامل.",
+      "severity": "critical",
+      "findings": [
+        "نموذج التواصل الرئيسي يشير إلى رابط غير مهيأ (https://formspree.io/f/REPLACE_ME)، مما يعطل استقبال العملاء المحتملين (Leads).",
+        "المشكلة تؤثر بشكل مباشر على تحويلات الموقع وتجربة المستخدم لعدم وصول الاستفسارات.",
+        "سجل المهام الحالي يوضح وجود مهمة واحدة قيد التشغيل و3 مهام مفتوحة، مع خلو قائمة الموافقات المعلقة."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-3cf8e6d456a7-1796601533",
+    "key": "3cf8e6d456a7",
+    "to": "website_manager",
+    "from": "security_engineer",
+    "kind": "handoff",
+    "subject": "تحديث رابط معالجة نموذج الاتصال",
+    "payload": {
+      "detail": "تم رصد الرابط التجريبي 'https://formspree.io/f/REPLACE_ME' في نموذج الاتصال بالصفحة الرئيسية. يرجى استبداله بالمعرّف الفعلي والآمن لخدمة Formspree أو الواجهة الخلفية المعتمدة.",
+      "evidence_from": "security_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-06T23:58:53Z",
+    "updated": "2026-12-06T23:58:53Z",
+    "result": null
+  },
+  {
+    "id": "T-c0b357250a1c-1796601595",
+    "key": "c0b357250a1c",
+    "to": "website_manager",
+    "from": "performance_engineer",
+    "kind": "handoff",
+    "subject": "Placeholder form endpoint detected on home page",
+    "payload": {
+      "detail": "The contact form on the home page has 'https://formspree.io/f/REPLACE_ME' configured as its action endpoint, which will cause form submissions to fail.",
+      "evidence_from": "performance_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-06T23:59:55Z",
+    "updated": "2026-12-06T23:59:55Z",
+    "result": null
+  },
+  {
+    "id": "T-68a8d70afed2-1796601794",
+    "key": "68a8d70afed2",
+    "to": "website_manager",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "إصلاح عاجل: نقطة نهاية نموذج الاتصال في الصفحة الرئيسية",
+    "payload": {
+      "detail": "النموذج #contact-form مربوط بالرابط الوهمي https://formspree.io/f/REPLACE_ME. يرجى استبداله بمعرف Formspree الفعلي أو معالج الإرسال الصحيح لضمان استقبال طلبات العملاء.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-07T00:03:14Z",
+    "updated": "2026-12-07T00:03:14Z",
+    "result": null
+  },
+  {
+    "id": "T-7d1e05963031-1796601948",
+    "key": "7d1e05963031",
+    "to": "website_manager",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "إصلاح وتحديث نقطة نهاية نموذج التواصل الرئيسي",
+    "payload": {
+      "detail": "يرجى تصحيح إعدادات النموذج واستبدال الرابط المؤقت (REPLACE_ME) بمعرف Formspree المعتمد أو مسار واجهة برمجة التطبيقات الصحيح لاستئناف استقبال الطلبات.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-07T00:05:48Z",
+    "updated": "2026-12-07T00:05:48Z",
+    "result": null
+  },
+  {
+    "id": "T-fd72a8f663c5-1796601948",
+    "key": "fd72a8f663c5",
+    "to": "qa_engineer",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "التحقق من إرسال واستلام بيانات نموذج التواصل",
+    "payload": {
+      "detail": "فور انتهاء مدير الموقع من التعديل، يرجى إجراء اختبار فحص شامل للنموذج والتأكد من وصول بيانات التجربة بشكل سليم ودون أخطاء.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-07T00:05:48Z",
+    "updated": "2026-12-07T00:05:48Z",
+    "result": null
+  }
+]
