@@ -39,10 +39,12 @@
       "evidence_from": "security_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-06T23:58:53Z",
-    "updated": "2026-12-06T23:58:53Z",
-    "result": null
+    "updated": "2026-12-07T16:46:24Z",
+    "result": {
+      "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "
+    }
   },
   {
     "id": "T-c0b357250a1c-1796601595",
@@ -56,10 +58,12 @@
       "evidence_from": "performance_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-06T23:59:55Z",
-    "updated": "2026-12-06T23:59:55Z",
-    "result": null
+    "updated": "2026-12-07T16:47:03Z",
+    "result": {
+      "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "
+    }
   },
   {
     "id": "T-68a8d70afed2-1796601794",
@@ -73,10 +77,12 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-07T00:03:14Z",
-    "updated": "2026-12-07T00:03:14Z",
-    "result": null
+    "updated": "2026-12-07T16:47:35Z",
+    "result": {
+      "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "
+    }
   },
   {
     "id": "T-7d1e05963031-1796601948",
@@ -107,9 +113,11 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-07T00:05:48Z",
-    "updated": "2026-12-07T00:05:48Z",
-    "result": null
+    "updated": "2026-12-07T16:50:20Z",
+    "result": {
+      "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "
+    }
   }
 ]
