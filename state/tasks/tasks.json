@@ -96,10 +96,12 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-07T00:05:48Z",
-    "updated": "2026-12-07T00:05:48Z",
-    "result": null
+    "updated": "2026-12-08T16:24:59Z",
+    "result": {
+      "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "
+    }
   },
   {
     "id": "T-fd72a8f663c5-1796601948",
