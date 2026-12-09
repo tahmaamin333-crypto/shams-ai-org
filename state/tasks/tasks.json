@@ -121,5 +121,118 @@
     "result": {
       "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "
     }
+  },
+  {
+    "id": "T-3b4b9ae74b66-1796842465",
+    "key": "3b4b9ae74b66",
+    "to": "ceo",
+    "from": "database_manager",
+    "kind": "handoff",
+    "subject": "Alert: 5 Failed Tasks and Missing Database Telemetry",
+    "payload": {
+      "detail": "The operational report reflects 5 task failures and lacks critical telemetry for database integrity and daily backup verification.",
+      "evidence_from": "database_manager"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-09T18:54:25Z",
+    "updated": "2026-12-09T19:00:11Z",
+    "result": {
+      "summary": "رصد مؤشرات حرجة في العمليات التشغيلية تتضمن فشل 5 مهام وغياب القياسات الحيوية (telemetry) الخاصة بسلامة قاعدة البيانات والنسخ الاحتياطي اليومي.",
+      "severity": "critical",
+      "findings": [
+        "تسجيل 5 مهام فاشلة مقابل مهمة واحدة مكتملة و3 مهام مفتوحة ومهمة واحدة قيد التشغيل، مما يعكس معدل فشل مرتفع.",
+        "غياب البيانات التشغيلية والقياسات الحيوية الخاصة بالتحقق من سلامة قاعدة البيانات والنسخ الاحتياطي اليومي وفق تنبيه database_manager.",
+        "قائمة الموافقات المعلقة فارغة حالياً ولا توجد طلبات متأخرة."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-bcd06833d430-1796842510",
+    "key": "bcd06833d430",
+    "to": "website_manager",
+    "from": "security_engineer",
+    "kind": "handoff",
+    "subject": "تحديث رابط وجهة نموذج الاتصال (Formspree Endpoint)",
+    "payload": {
+      "detail": "يحتوي نموذج الاتصال على القيمة الافتراضية 'https://formspree.io/f/REPLACE_ME'. يُرجى استبدالها بمعرّف النموذج الصحيح والآمن لاستقبال الرسائل بشكل سليم.",
+      "evidence_from": "security_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-09T18:55:10Z",
+    "updated": "2026-12-09T18:55:10Z",
+    "result": null
+  },
+  {
+    "id": "T-da24dc2c3ba1-1796842607",
+    "key": "da24dc2c3ba1",
+    "to": "website_manager",
+    "from": "performance_engineer",
+    "kind": "handoff",
+    "subject": "Unconfigured Formspree endpoint on contact form",
+    "payload": {
+      "detail": "The home page contact form still uses the placeholder action URL 'https://formspree.io/f/REPLACE_ME'.",
+      "evidence_from": "performance_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-09T18:56:47Z",
+    "updated": "2026-12-09T18:56:47Z",
+    "result": null
+  },
+  {
+    "id": "T-25ce5c345158-1796842714",
+    "key": "25ce5c345158",
+    "to": "website_manager",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "عاجل: نموذج التواصل بالصفحة الرئيسية لا يزال يحتوي على نقطة نهاية غير مفعلة (REPLACE_ME)",
+    "payload": {
+      "detail": "أظهر فحص ev_home_facts وجود الرابط 'https://formspree.io/f/REPLACE_ME' في placeholder_endpoints الخاص بنموذج contact-form. يرجى استبداله بمعرف Formspree الفعلي لتفعيل استقبال رسائل واستفسارات العملاء.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-09T18:58:34Z",
+    "updated": "2026-12-09T18:58:34Z",
+    "result": null
+  },
+  {
+    "id": "T-1fd37c7423ec-1796842811",
+    "key": "1fd37c7423ec",
+    "to": "database_manager",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "فحص غياب بيانات القياسات الحيوية والنسخ الاحتياطي",
+    "payload": {
+      "detail": "يرجى التحقيق الفوري في سبب انقطاع القياسات الحيوية لسلامة قاعدة البيانات والتأكد من نجاح النسخ الاحتياطي اليومي ورفع تقرير بالحالة.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-09T19:00:11Z",
+    "updated": "2026-12-09T19:00:11Z",
+    "result": null
+  },
+  {
+    "id": "T-64e4d7a60b18-1796842811",
+    "key": "64e4d7a60b18",
+    "to": "qa_engineer",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "تحليل أسباب فشل المهام الخمس التشغيلية",
+    "payload": {
+      "detail": "يرجى مراجعة سجلات المهام الخمس التي تم تسجيل فشلها وتحديد أسباب الفشل وآليات المعالجة لمنع تكرارها.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-09T19:00:11Z",
+    "updated": "2026-12-09T19:00:11Z",
+    "result": null
   }
 ]
