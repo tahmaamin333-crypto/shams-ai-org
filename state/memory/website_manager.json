@@ -14,5 +14,29 @@
     "tags": [
       "ok"
     ]
+  },
+  {
+    "ts": "2026-12-10T20:41:59Z",
+    "agent": "website_manager",
+    "text": "جميع صفحات خريطة الموقع الـ 12 وروابط الموقع الـ 23 تعمل بحالة 200 واستجابة سريعة، ولكن تم رصد بقاء رابط وجهة نموذج الاتصال على القيمة الافتراضية المؤقتة (REPLACE_ME) مما يعطل استلام استفسارات الزوار.",
+    "tags": [
+      "warn"
+    ]
+  },
+  {
+    "ts": "2026-12-10T20:42:36Z",
+    "agent": "website_manager",
+    "text": "All 12 sitemap pages and 23 checked assets are healthy and fast with HTTP 200, but the homepage contact form action remains configured with a placeholder URL, preventing form submissions.",
+    "tags": [
+      "warn"
+    ]
+  },
+  {
+    "ts": "2026-12-10T20:43:29Z",
+    "agent": "website_manager",
+    "text": "جميع صفحات الموقع الـ 12 والروابط المفحوصة تعمل بنجاح وبسرعة ممتازة (HTTP 200)، إلا أن نموذج الاتصال بالصفحة الرئيسية لا يزال معطلاً وظيفياً لاعتماده على نقطة نهاية افتراضية (REPLACE_ME).",
+    "tags": [
+      "critical"
+    ]
   }
 ]
