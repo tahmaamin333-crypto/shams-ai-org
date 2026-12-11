@@ -38,5 +38,29 @@
     "tags": [
       "critical"
     ]
+  },
+  {
+    "ts": "2026-12-11T21:49:13Z",
+    "agent": "website_manager",
+    "text": "جميع صفحات خريطة الموقع الـ 12 والروابط المفحوصة تعمل بنجاح (HTTP 200) وسرعة استجابة ممتازة، ولكن نموذج الاتصال بالصفحة الرئيسية يحتوي على نقطة نهاية افتراضية مؤقتة (REPLACE_ME) تعيق استلام استفسارات العملاء.",
+    "tags": [
+      "warn"
+    ]
+  },
+  {
+    "ts": "2026-12-11T21:50:14Z",
+    "agent": "website_manager",
+    "text": "All 12 sitemap URLs and 23 monitored links return HTTP 200 with response times under 200ms and optimal page weights. However, the homepage contact form endpoint remains set to a placeholder URL ('https://formspree.io/f/REPLACE_ME'), blocking customer inquiries.",
+    "tags": [
+      "warn"
+    ]
+  },
+  {
+    "ts": "2026-12-11T21:51:10Z",
+    "agent": "website_manager",
+    "text": "جميع صفحات خريطة الموقع الـ 12 والروابط المفحوصة تعمل بنجاح (HTTP 200) وبسرعة ممتازة، ولكن لا يزال نموذج التواصل الرئيسي معطلاً بسبب احتواء الرابط على قيمة مؤقتة (REPLACE_ME) مما يمنع إرسال الاستفسارات ويشكل حظر إطلاق.",
+    "tags": [
+      "critical"
+    ]
   }
 ]

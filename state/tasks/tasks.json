@@ -392,10 +392,20 @@
       "evidence_from": "security_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "done",
     "created": "2026-12-10T20:46:16Z",
-    "updated": "2026-12-10T20:46:16Z",
-    "result": null
+    "updated": "2026-12-11T21:49:13Z",
+    "result": {
+      "summary": "جميع صفحات خريطة الموقع الـ 12 والروابط المفحوصة تعمل بنجاح (HTTP 200) وسرعة استجابة ممتازة، ولكن نموذج الاتصال بالصفحة الرئيسية يحتوي على نقطة نهاية افتراضية مؤقتة (REPLACE_ME) تعيق استلام استفسارات العملاء.",
+      "severity": "warn",
+      "findings": [
+        "فحص خريطة الموقع أظهر 12 صفحة و23 مورداً بحالة HTTP 200 ودون أي روابط مكسورة أو بطء يتجاوز 3 ثوانٍ.",
+        "نموذج التواصل بالصفحة الرئيسية يعتمد على رابط افتراضي غير مفعل (https://formspree.io/f/REPLACE_ME) مما يمنع وصول رسائل العملاء."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
   },
   {
     "id": "T-ea893d3a5759-1796935600",
@@ -409,10 +419,21 @@
       "evidence_from": "performance_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "done",
     "created": "2026-12-10T20:46:40Z",
-    "updated": "2026-12-10T20:46:40Z",
-    "result": null
+    "updated": "2026-12-11T21:50:14Z",
+    "result": {
+      "summary": "All 12 sitemap URLs and 23 monitored links return HTTP 200 with response times under 200ms and optimal page weights. However, the homepage contact form endpoint remains set to a placeholder URL ('https://formspree.io/f/REPLACE_ME'), blocking customer inquiries.",
+      "severity": "warn",
+      "findings": [
+        "All 12 sitemap URLs returned HTTP 200 with zero non-200 responses and zero pages exceeding 3 seconds.",
+        "All 23 monitored URLs and assets loaded quickly (maximum response time: 161ms, maximum asset size: 81.8KB).",
+        "The homepage contact form action is currently pointing to 'https://formspree.io/f/REPLACE_ME', preventing visitors from submitting contact requests."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 1,
+      "approvals": []
+    }
   },
   {
     "id": "T-96f830c7e88c-1796935658",
@@ -454,10 +475,21 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "done",
     "created": "2026-12-10T20:47:38Z",
-    "updated": "2026-12-10T20:47:38Z",
-    "result": null
+    "updated": "2026-12-11T21:51:10Z",
+    "result": {
+      "summary": "جميع صفحات خريطة الموقع الـ 12 والروابط المفحوصة تعمل بنجاح (HTTP 200) وبسرعة ممتازة، ولكن لا يزال نموذج التواصل الرئيسي معطلاً بسبب احتواء الرابط على قيمة مؤقتة (REPLACE_ME) مما يمنع إرسال الاستفسارات ويشكل حظر إطلاق.",
+      "severity": "critical",
+      "findings": [
+        "فحص خريطة الموقع أظهر أن جميع الـ 12 صفحة تعيد رمز الحالة 200 دون وجود أي صفحات بطيئة تتجاوز 3 ثوانٍ.",
+        "فحص 23 رابطاً وأصلاً للموقع أظهر استجابة سريعة جداً (بين 65ms و121ms) وأحجام صفحات ضمن الحدود الطبيعية.",
+        "نموذج التواصل في الصفحة الرئيسية ما زال يستخدم نقطة النهاية المؤقتة 'https://formspree.io/f/REPLACE_ME'، مما يعطل إرسال رسائل واستفسارات العملاء بنجاح ويمثل حظر إطلاق."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
   },
   {
     "id": "T-f3d3a9b9dee9-1796935738",
@@ -522,10 +554,21 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "done",
     "created": "2026-12-10T20:50:32Z",
-    "updated": "2026-12-10T20:50:32Z",
-    "result": null
+    "updated": "2026-12-11T21:54:07Z",
+    "result": {
+      "summary": "فشل اختبار مسار إرسال نموذج استفسارات العملاء نتيجة استمرار ربطه بنقطة نهاية تجريبية غير مفعلة، مما يعطل التقاط الطلبات ويوجب حظر الإطلاق حتى المعالجة.",
+      "severity": "critical",
+      "findings": [
+        "يحتوي نموذج التواصل الرئيسي (contact-form) على نقطة نهاية تجريبية غير مجهزة للاستخدام الفعلي: https://formspree.io/f/REPLACE_ME.",
+        "تعطل مسار إرسال استفسارات العملاء بالكامل بسبب القيمة المؤقتة REPLACE_ME، مما يؤدي إلى فقدان أي طلبات واردة من الزوار.",
+        "جميع الروابط والصفحات المفحوصة (23 رابطاً) تعمل بشكل سليم وبحالة HTTP 200 OK دون مشاكل في الوصول."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
   },
   {
     "id": "T-594b24d729c7-1796935865",
@@ -556,9 +599,417 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "done",
     "created": "2026-12-10T20:51:05Z",
-    "updated": "2026-12-10T20:51:05Z",
+    "updated": "2026-12-11T21:53:43Z",
+    "result": {
+      "summary": "مؤشرات أداء الصفحة الرئيسية وسرعة الاستجابة سليمة (223 مللي ثانية وحجم 77.5 كيلوبايت لـ 12 مساراً بنجاح)، لكن سجلات المهام الفاشلة الست المطلوبة غير متوفرة في الأدلة المتاحة.",
+      "severity": "warn",
+      "findings": [
+        "زمن استجابة الصفحة الرئيسية بلغ 223ms مع حجم صفحة 77,495 بايت (~77.5 KB)، ولا يوجد تراجع في حجم الصفحة.",
+        "فحص صحة الموقع شمل 12 مساراً في خريطة الموقع، وجميعها استجابت بنجاح دون أي أخطاء (0 non-200) ودون بطء يتجاوز 3 ثوانٍ.",
+        "سجلات التشغيل وتفاصيل المهام الفاشلة الست المشار إليها في التكليف غير مدرجة ومفقودة تماماً من الأدلة الحالية.",
+        "بيانات LCP وتجربة المستخدم الفعلية (Core Web Vitals) من جانب العميل غير متوفرة في الأدلة.",
+        "نموذج الاتصال لا يزال يحتوي على نقطة نهاية افتراضية غير مهيأة (https://formspree.io/f/REPLACE_ME)."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 1,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-aacc63e74d9b-1797025753",
+    "key": "aacc63e74d9b",
+    "to": "content_manager",
+    "from": "website_manager",
+    "kind": "handoff",
+    "subject": "تحديث رابط نموذج التواصل Formspree",
+    "payload": {
+      "detail": "يرجى تجهيز وتضمين معرّف Formspree الفعلي والمعتمد بدلاً من الرابط الافتراضي REPLACE_ME في نموذج الاتصال بالصفحة الرئيسية.",
+      "evidence_from": "website_manager"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:49:13Z",
+    "updated": "2026-12-11T21:49:13Z",
+    "result": null
+  },
+  {
+    "id": "T-a08eee3c8b81-1797025753",
+    "key": "a08eee3c8b81",
+    "to": "qa_engineer",
+    "from": "website_manager",
+    "kind": "handoff",
+    "subject": "التحقق من عمل نموذج التواصل بعد التحديث",
+    "payload": {
+      "detail": "يرجى اختبار إرسال النموذج بعد تحديث نقطة النهاية للتحقق من تدفق البيانات وعدم حدوث أخطاء برمجية.",
+      "evidence_from": "website_manager"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-11T21:49:13Z",
+    "updated": "2026-12-11T21:54:40Z",
+    "result": {
+      "summary": "فشل اختبار نموذج التواصل؛ نقطة النهاية (Endpoint) لا تزال تحتوي على القيمة التجريبية المؤقتة ولم يتم تحديثها فعلياً، مما يمنع استلام طلبات العملاء ويستوجب حظر الإطلاق.",
+      "severity": "critical",
+      "findings": [
+        "نموذج التواصل الرئيسي (#contact-form) لا يزال يشير إلى نقطة نهاية وهمية: https://formspree.io/f/REPLACE_ME وفقاً لبيانات ev_home_facts.",
+        "لم يتم استبدال القيمة المؤقتة بنقطة نهاية حقيقية تعمل على استقبال البيانات وتمريرها.",
+        "تم التحقق من سلامة كافة الروابط الداخلية والأصول (23 رابطاً) وجميعها تعمل بنجاح مع استجابة 200 OK وسرعة تحميل ممتازة."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 1,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-4443a9692e93-1797025814",
+    "key": "4443a9692e93",
+    "to": "qa_engineer",
+    "from": "website_manager",
+    "kind": "handoff",
+    "subject": "Verify contact form submission flow and error handling",
+    "payload": {
+      "detail": "Inspect and validate the contact form submission behavior once the production Formspree endpoint is configured to ensure proper lead capture and success messaging.",
+      "evidence_from": "website_manager"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-11T21:50:14Z",
+    "updated": "2026-12-11T21:54:54Z",
+    "result": {
+      "summary": "فشل التحقق من تدفق إرسال نموذج التواصل ومعالجة الأخطاء؛ حيث لا تزال نقطة النهاية تحتوي على القيمة المؤقتة وغير مفعلة في الإنتاج.",
+      "severity": "critical",
+      "findings": [
+        "النموذج الرئيسي (id='contact-form') لا يزال يشير إلى الرابط التجريبي المؤقت https://formspree.io/f/REPLACE_ME بدلاً من نقطة نهاية Formspree الإنتاجية.",
+        "تعذر اختبار التقاط بيانات العملاء المحتملين (Lead Capture) أو رسائل النجاح والخطأ نظراً لعدم تحديث ونشر المعرف الفعلي لنقطة النهاية.",
+        "جميع روابط الموقع والصفحات الأخرى تعمل بحالة استجابة سليمة 200، لكن تعطل النموذج يحظر اعتماد الإطلاق."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-1a624a458e53-1797025870",
+    "key": "1a624a458e53",
+    "to": "content_manager",
+    "from": "website_manager",
+    "kind": "handoff",
+    "subject": "تحديث نقطة نهاية نموذج التواصل الرئيسي",
+    "payload": {
+      "detail": "يرجى تجهيز وتطبيق معرف نموذج Formspree الحقيقي والخاص بالإنتاج بدلاً من القيمة المؤقتة 'REPLACE_ME' لإعادة تفعيل استلام الرسائل.",
+      "evidence_from": "website_manager"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:51:10Z",
+    "updated": "2026-12-11T21:51:10Z",
+    "result": null
+  },
+  {
+    "id": "T-2eaf4590e29e-1797025870",
+    "key": "2eaf4590e29e",
+    "to": "qa_engineer",
+    "from": "website_manager",
+    "kind": "handoff",
+    "subject": "التحقق من إرسال النموذج بعد تحديث النقطة النهائية",
+    "payload": {
+      "detail": "إجراء فحص تجريبي للتأكد من نجاح الإرسال وتسجيل التحويل بمجرد إتاحة المعرف الجديد والموافقة عليه.",
+      "evidence_from": "website_manager"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:51:10Z",
+    "updated": "2026-12-11T21:51:10Z",
+    "result": null
+  },
+  {
+    "id": "T-6cad15f5324f-1797025888",
+    "key": "6cad15f5324f",
+    "to": "ceo",
+    "from": "customer_service",
+    "kind": "handoff",
+    "subject": "تعطل نموذج استقبال طلبات العملاء في الموقع",
+    "payload": {
+      "detail": "نموذج الاتصال يستخدم رابطاً تجريبياً (REPLACE_ME) في Formspree، مما يحول دون استلام أي استفسارات أو طلبات عروض أسعار من العملاء المحتملين.",
+      "evidence_from": "customer_service"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-11T21:51:28Z",
+    "updated": "2026-12-11T21:55:59Z",
+    "result": {
+      "summary": "رصد استمرار تعطل نموذج الاتصال واستقبال طلبات عروض الأسعار بالموقع بسبب رابط تجريبي (REPLACE_ME)، مع استمرار تسجيل 6 مهام فاشلة و16 مهمة مفتوحة تتطلب المتابعة الفورية.",
+      "severity": "critical",
+      "findings": [
+        "تعطل نموذج التقاط طلبات العملاء بالكامل نتيجة وجود رابط Formspree تجريبي غير مفعل (REPLACE_ME) وفقاً لبلاغ خدمة العملاء.",
+        "وجود 6 مهام فاشلة و16 مهمة مفتوحة و1 مهمة قيد التشغيل ضمن مقاييس المهام العامة دون وجود تفاصيل إضافية عن أسباب الفشل في الأدلة المتاحة.",
+        "قائمة الموافقات المعلقة فارغة ولا توجد طلبات متأخرة لأكثر من 48 ساعة."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-235758e9e0d9-1797025914",
+    "key": "235758e9e0d9",
+    "to": "ceo",
+    "from": "database_manager",
+    "kind": "handoff",
+    "subject": "Missing Database Telemetry and Elevated Task Failures",
+    "payload": {
+      "detail": "Routine check detected 6 failed tasks, and telemetry verifying database integrity, daily backups, and lead duplication remains unavailable.",
+      "evidence_from": "database_manager"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-11T21:51:54Z",
+    "updated": "2026-12-11T21:57:22Z",
+    "result": {
+      "summary": "رصد استمرار ارتفاع المهام الفاشلة إلى 6 مهام مع غياب تام للقياسات الحيوية (Telemetry) الخاصة بقاعدة البيانات والنسخ الاحتياطي وسلامة تكرار بيانات العملاء.",
+      "severity": "critical",
+      "findings": [
+        "تسجيل 6 مهام فاشلة مقابل 18 مهمة مكتملة و17 مهمة مفتوحة ومهمة واحدة قيد التشغيل، مما يعكس استمرار التعثر في تنفيذ بعض العمليات التشغيلية.",
+        "غياب المقاييس والأدلة الفنية الخاصة بالتحقق من سلامة قاعدة البيانات، والنسخ الاحتياطي اليومي، وتكرار بيانات العملاء المحتملين (Leads).",
+        "لا توجد موافقات معلقة في قائمة الموافقات الحالية."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-f0d79046ae58-1797025953",
+    "key": "f0d79046ae58",
+    "to": "website_manager",
+    "from": "security_engineer",
+    "kind": "handoff",
+    "subject": "معالجة الرابط الافتراضي لنموذج الاتصال",
+    "payload": {
+      "detail": "نموذج الاتصال يحتوي على الرابط الافتراضي https://formspree.io/f/REPLACE_ME. يرجى تهيئة الرابط الصحيح والآمن لاستقبال استفسارات العملاء.",
+      "evidence_from": "security_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:52:33Z",
+    "updated": "2026-12-11T21:52:33Z",
+    "result": null
+  },
+  {
+    "id": "T-3b35c1c1e6bc-1797026023",
+    "key": "3b35c1c1e6bc",
+    "to": "qa_engineer",
+    "from": "performance_engineer",
+    "kind": "handoff",
+    "subject": "عدم توفر سجلات المهام الفاشلة الست في بيانات الأدلة",
+    "payload": {
+      "detail": "بناءً على طلب تزويدكم بسجلات المهام التشغيلية الست الفاشلة لتحليل الأسباب الجذرية، نلفت عنايتكم إلى أن الأدلة التقنية المرفقة تخلو تماماً من سجلات الأخطاء أو تفاصيل تلك المهام، بينما تؤكد الفحوصات الحالية سلامة زمن الاستجابة للموقع (223ms و12 مساراً بنجاح 200).",
+      "evidence_from": "performance_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:53:43Z",
+    "updated": "2026-12-11T21:53:43Z",
+    "result": null
+  },
+  {
+    "id": "T-07df15969a67-1797026047",
+    "key": "07df15969a67",
+    "to": "website_manager",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "عطل حرج: تحديث نقطة نهاية نموذج التواصل الرئيسي",
+    "payload": {
+      "detail": "يرجى استبدال نقطة النهاية التجريبية (https://formspree.io/f/REPLACE_ME) في نموذج التواصل contact-form بالمعرّف الحقيقي والفعلي لـ Formspree لضمان استلام طلبات العملاء.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:54:07Z",
+    "updated": "2026-12-11T21:54:07Z",
+    "result": null
+  },
+  {
+    "id": "T-cc774ea649e6-1797026047",
+    "key": "cc774ea649e6",
+    "to": "ceo",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "حظر إطلاق مسار النماذج: تعطل استلام استفسارات العملاء",
+    "payload": {
+      "detail": "تم رصد استمرار الخلل الحرج في نموذج الاتصال بسبب نقطة النهاية المؤقتة REPLACE_ME، وتم حظر اعتماد المسار حتى اكتمال التعديل البرمجي من مدير الموقع.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "done",
+    "created": "2026-12-11T21:54:07Z",
+    "updated": "2026-12-11T21:58:22Z",
+    "result": {
+      "summary": "استمرار حظر إطلاق مسار النماذج نتيجة تعطل استقبال استفسارات العملاء عبر نقطة النهاية المؤقتة REPLACE_ME، مع رصد 6 مهام فاشلة و18 مهمة مفتوحة.",
+      "severity": "critical",
+      "findings": [
+        "حظر اعتماد مسار النماذج من قِبل مهندس الجودة (qa_engineer) بسبب بقاء نقطة النهاية REPLACE_ME دون استبدال برمجي.",
+        "استمرار توقف استلام استفسارات وطلبات العملاء عبر نموذج الاتصال بالموقع الرئيسي.",
+        "حالة المهام الحالية تشير إلى وجود 6 مهام فاشلة و18 مهمة مفتوحة ومهمة واحدة قيد التنفيذ، مع خلو قائمة الموافقات المعلقة."
+      ],
+      "model": "gemini-flash-latest",
+      "handoffs_created": 2,
+      "approvals": []
+    }
+  },
+  {
+    "id": "T-81a40e58dc24-1797026080",
+    "key": "81a40e58dc24",
+    "to": "website_manager",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "رفض التحديث: نقطة نهاية نموذج التواصل لا تزال REPLACE_ME",
+    "payload": {
+      "detail": "أظهر الفحص البرمجي لبيانات الصفحة الرئيسية أن نموذج التواصل ما زال مرتبطاً بالرابط المؤقت (https://formspree.io/f/REPLACE_ME). يرجى نشر التحديث الفعلي وتضمين معرف النموذج الصحيح لنتمكن من إعادة الفحص والمصادقة على الإطلاق.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:54:40Z",
+    "updated": "2026-12-11T21:54:40Z",
+    "result": null
+  },
+  {
+    "id": "T-918298e5a457-1797026094",
+    "key": "918298e5a457",
+    "to": "website_manager",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "استبدال نقطة النهاية المؤقتة REPLACE_ME بمعرف Formspree الفعلي",
+    "payload": {
+      "detail": "يرجى تحديث قيمة endpoint في نموذج الاتصال بالصفحة الرئيسية ونشر التعديل حتى يتمكن فريق الجودة من اختبار سيناريوهات الإرسال والتحقق ورسائل التأكيد.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:54:54Z",
+    "updated": "2026-12-11T21:54:54Z",
+    "result": null
+  },
+  {
+    "id": "T-ca3986f6288b-1797026094",
+    "key": "ca3986f6288b",
+    "to": "ceo",
+    "from": "qa_engineer",
+    "kind": "handoff",
+    "subject": "حظر إطلاق ميزة التقاط العملاء لعدم تهيئة نموذج التواصل",
+    "payload": {
+      "detail": "تم رصد استمرار ربط نموذج الاتصال برابط Formspree تجريبي غير صالح (REPLACE_ME)، مما يعطل استلام استفسارات وطلبات العملاء تماماً ويمنع اعتماد الإطلاق.",
+      "evidence_from": "qa_engineer"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:54:54Z",
+    "updated": "2026-12-11T21:54:54Z",
+    "result": null
+  },
+  {
+    "id": "T-96d3dacb2ba0-1797026159",
+    "key": "96d3dacb2ba0",
+    "to": "website_manager",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "إصلاح رابط نموذج الاتصال واستقبال الطلبات في الموقع",
+    "payload": {
+      "detail": "يرجى استبدال القيمة التجريبية (REPLACE_ME) في إعدادات Formspree بنقطة النهاية الصحيحة لبيئة الإنتاج فوراً لتمكين استقبال طلبات العملاء.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:55:59Z",
+    "updated": "2026-12-11T21:55:59Z",
+    "result": null
+  },
+  {
+    "id": "T-859ba6594127-1797026159",
+    "key": "859ba6594127",
+    "to": "qa_engineer",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "اختبار مسار إرسال نموذج التواصل والتحقق من وصول البيانات",
+    "payload": {
+      "detail": "يرجى إجراء فحص شامل لنموذج التواصل وطلب عروض الأسعار والتأكد من نجاح الإرسال وتوجيه البيانات بالشكل الصحيح بعد قيام مسؤول الموقع بالتحديث.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:55:59Z",
+    "updated": "2026-12-11T21:55:59Z",
+    "result": null
+  },
+  {
+    "id": "T-7c486fb09a39-1797026242",
+    "key": "7c486fb09a39",
+    "to": "database_manager",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "استعادة مقاييس قاعدة البيانات والتحقق من النسخ الاحتياطي",
+    "payload": {
+      "detail": "يُرجى فحص وتفعيل القياسات الحيوية (telemetry) الخاصة بسلامة قاعدة البيانات، وتقديم تقرير عاجل يثبت نجاح النسخ الاحتياطي اليومي وفحص عدم وجود تكرار لبيانات العملاء.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:57:22Z",
+    "updated": "2026-12-11T21:57:22Z",
+    "result": null
+  },
+  {
+    "id": "T-e52a908ec678-1797026242",
+    "key": "e52a908ec678",
+    "to": "qa_engineer",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "فحص وتحليل أسباب المهام الفاشلة الست",
+    "payload": {
+      "detail": "يُرجى تشخيص الأسباب الجذرية لفشل المهام الـ 6 المكتشفة، والتنسيق لإعادة تشغيلها أو معالجة الأخطاء المسببة لإخفاقها.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:57:22Z",
+    "updated": "2026-12-11T21:57:22Z",
+    "result": null
+  },
+  {
+    "id": "T-d9a3e26f435e-1797026302",
+    "key": "d9a3e26f435e",
+    "to": "website_manager",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "إصلاح برمجي عاجل لنقطة نهاية نموذج الاتصال",
+    "payload": {
+      "detail": "المطلوب استبدال نقطة النهاية المؤقتة REPLACE_ME في كود نموذج الاتصال بعنوان المعالجة الفعلي فوراً لفك حظر الإطلاق وتمكين استلام الاستفسارات.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:58:22Z",
+    "updated": "2026-12-11T21:58:22Z",
+    "result": null
+  },
+  {
+    "id": "T-2d3fb9d42c4a-1797026302",
+    "key": "2d3fb9d42c4a",
+    "to": "qa_engineer",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "إعادة اختبار نموذج الاتصال بعد تعديل مدير الموقع",
+    "payload": {
+      "detail": "يرجى التحقق وإعادة اختبار نموذج الاتصال بمجرد تسليم التعديل من مدير الموقع للتأكد من وصول بيانات الاستفسارات ورفع حظر المسار.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-11T21:58:22Z",
+    "updated": "2026-12-11T21:58:22Z",
     "result": null
   }
 ]
