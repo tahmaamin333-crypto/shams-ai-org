@@ -38,5 +38,13 @@
     "tags": [
       "ok"
     ]
+  },
+  {
+    "ts": "2026-12-13T19:49:03Z",
+    "agent": "performance_engineer",
+    "text": "Home page response time is excellent at 75ms and all 12 sitemap routes responded under 3s, but home page weight increased to 90.4 KB (up from ~77.5 KB) and client-side LCP metrics are missing from evidence.",
+    "tags": [
+      "warn"
+    ]
   }
 ]

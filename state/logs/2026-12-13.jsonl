@@ -1,0 +1,44 @@
+{"ts": "2026-12-13T19:47:07Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 16059, "tokens": 3123}
+{"ts": "2026-12-13T19:47:07Z", "agent": "website_manager", "event": "task_created", "task": "T-1478274cc4fb-1797191227", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-13T19:47:07Z", "agent": "website_manager", "event": "task_done", "task": "T-594b24d729c7-1796935865", "severity": "critical"}
+{"ts": "2026-12-13T19:47:21Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 11766, "tokens": 2724}
+{"ts": "2026-12-13T19:47:21Z", "agent": "website_manager", "event": "task_created", "task": "T-f820afa197f9-1797191241", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-13T19:47:21Z", "agent": "website_manager", "event": "task_done", "task": "T-f0d79046ae58-1797025953", "severity": "warn"}
+{"ts": "2026-12-13T19:47:42Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 17186, "tokens": 3164}
+{"ts": "2026-12-13T19:47:42Z", "agent": "website_manager", "event": "task_created", "task": "T-ef90a1e12ae9-1797191262", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-13T19:47:42Z", "agent": "website_manager", "event": "task_done", "task": "T-07df15969a67-1797026047", "severity": "critical"}
+{"ts": "2026-12-13T19:47:50Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 7831, "tokens": 1485}
+{"ts": "2026-12-13T19:47:50Z", "agent": "customer_service", "event": "task_created", "task": "T-a8e2c2a5d33f-1797191270", "to": "ceo", "kind": "handoff"}
+{"ts": "2026-12-13T19:47:50Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "critical"}
+{"ts": "2026-12-13T19:48:06Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 15857, "tokens": 1631}
+{"ts": "2026-12-13T19:48:06Z", "agent": "database_manager", "event": "task_created", "task": "T-49d2c31791ce-1797191286", "to": "ceo", "kind": "handoff"}
+{"ts": "2026-12-13T19:48:06Z", "agent": "database_manager", "event": "task_done", "task": "T-c3636cbd183e-1797108269", "severity": "warn"}
+{"ts": "2026-12-13T19:48:38Z", "agent": "security_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 17301, "tokens": 1789}
+{"ts": "2026-12-13T19:48:38Z", "agent": "security_engineer", "event": "task_created", "task": "T-4e8148c4a2d4-1797191318", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:48:38Z", "agent": "security_engineer", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2026-12-13T19:49:03Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 24083, "tokens": 2227}
+{"ts": "2026-12-13T19:49:03Z", "agent": "performance_engineer", "event": "task_created", "task": "T-af77447577d6-1797191343", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:49:03Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2026-12-13T19:49:20Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 14103, "tokens": 3272}
+{"ts": "2026-12-13T19:49:20Z", "agent": "qa_engineer", "event": "task_created", "task": "T-83b37086540e-1797191360", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:49:20Z", "agent": "qa_engineer", "event": "task_created", "task": "T-eea1a3b2e913-1797191360", "to": "ceo", "kind": "handoff"}
+{"ts": "2026-12-13T19:49:20Z", "agent": "qa_engineer", "event": "task_done", "task": "T-e52a908ec678-1797026242", "severity": "critical"}
+{"ts": "2026-12-13T19:49:39Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 17267, "tokens": 3055}
+{"ts": "2026-12-13T19:49:39Z", "agent": "qa_engineer", "event": "task_created", "task": "T-8496b536e5a8-1797191379", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:49:39Z", "agent": "qa_engineer", "event": "task_created", "task": "T-6e51012d0317-1797191379", "to": "ceo", "kind": "handoff"}
+{"ts": "2026-12-13T19:49:39Z", "agent": "qa_engineer", "event": "task_done", "task": "T-2d3fb9d42c4a-1797026302", "severity": "critical"}
+{"ts": "2026-12-13T19:49:59Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 15927, "tokens": 2881}
+{"ts": "2026-12-13T19:49:59Z", "agent": "qa_engineer", "event": "task_created", "task": "T-796491353d9f-1797191399", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:49:59Z", "agent": "qa_engineer", "event": "task_done", "task": "T-96f62fc8c4fb-1797107526", "severity": "critical"}
+{"ts": "2026-12-13T19:50:35Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 21719, "tokens": 1811}
+{"ts": "2026-12-13T19:50:35Z", "agent": "ceo", "event": "task_created", "task": "T-69d2780d5f37-1797191435", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:50:36Z", "agent": "ceo", "event": "task_created", "task": "T-f220e4546207-1797191436", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-13T19:50:36Z", "agent": "ceo", "event": "task_done", "task": "T-c906ae8c8c62-1797108030", "severity": "critical"}
+{"ts": "2026-12-13T19:51:11Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 20868, "tokens": 1952}
+{"ts": "2026-12-13T19:51:11Z", "agent": "ceo", "event": "task_created", "task": "T-5590c1fd2396-1797191471", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:51:11Z", "agent": "ceo", "event": "task_created", "task": "T-544fa774ec4e-1797191471", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-13T19:51:11Z", "agent": "ceo", "event": "task_done", "task": "T-26e7958ff400-1797108091", "severity": "critical"}
+{"ts": "2026-12-13T19:52:01Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 35635, "tokens": 2071}
+{"ts": "2026-12-13T19:52:01Z", "agent": "ceo", "event": "task_created", "task": "T-f3fe7d4b22cd-1797191521", "to": "website_manager", "kind": "handoff"}
+{"ts": "2026-12-13T19:52:01Z", "agent": "ceo", "event": "task_created", "task": "T-cfb764ac2df7-1797191521", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-13T19:52:01Z", "agent": "ceo", "event": "task_done", "task": "T-a8e2c2a5d33f-1797191270", "severity": "critical"}
