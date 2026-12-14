@@ -1,9 +1,11 @@
 {
   "site": {
-    "live_url": "https://shamsalnil.com",
+    "live_url": "https://tahmaamin333-crypto.github.io/shams-elnile",
     "repo": "tahmaamin333-crypto/shams-elnile",
-    "pages_source": "unknown-vercel",
-    "contact_form_endpoint": "https://formspree.io/f/REPLACE_ME"
+    "pages_source": "github-pages",
+    "contact_form_endpoint": "https://script.google.com/macros/s/AKfycbx278OjIN86hqEsf5VQKZEYnmzR_diowD6TLsgbaK6A3Q3LTC0LqWzqkdyNPZa_eFKm/exec",
+    "out_of_scope": ["https://shamsalnil.com"],
+    "notes": "The site this team manages is the GitHub Pages copy at live_url (repo shams-elnile). shamsalnil.com is NOT ours - we have no deploy access - so never create tasks about it. The contact form posts to contact_form_endpoint (Google Apps Script) and is verified working: every lead is emailed to tahmaamin333@gmail.com. Only raise the form if that endpoint actually fails. Cards showing the word for 'coming soon' on videos.html are intentional placeholders until YouTube IDs are added - not a bug. Never create a handoff for an issue that already has an open task with the same subject; report it instead."
   },
   "agents": [
     {
