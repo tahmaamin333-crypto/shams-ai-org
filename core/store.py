@@ -1,5 +1,5 @@
 """File-based operational store: tasks, memory, logs, metrics. All JSON/JSONL, git-reviewable."""
-import json, os, time, hashlib
+import json, os, re, time, hashlib
 ROOT = os.environ.get("SHAMS_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 STATE = os.path.join(ROOT, "state")
 
@@ -36,8 +36,26 @@ def log(agent, event, **kw):
     return rec
 
 
+def _norm_subject(s):
+    s = (s or "").strip().lower()
+    s = re.sub(r"[\u064b-\u0652]", "", s)
+    s = re.sub(r"[^\w\u0600-\u06ff]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def _tokens(s):
+    return {w for w in _norm_subject(s).split() if len(w) > 2}
+
+
+def _same_issue(a, b):
+    ta, tb = _tokens(a), _tokens(b)
+    if not ta or not tb:
+        return False
+    return len(ta & tb) / min(len(ta), len(tb)) >= 0.6
+
+
 def task_key(agent, kind, subject):
-    return hashlib.sha1(f"{agent}|{kind}|{subject}".encode()).hexdigest()[:12]
+    return hashlib.sha1(f"{agent}|{kind}|{_norm_subject(subject)}".encode()).hexdigest()[:12]
 
 
 def _tasks():
@@ -53,7 +71,11 @@ def create_task(to_agent, kind, subject, payload=None, from_agent="system", prio
     tasks = _tasks()
     key = task_key(to_agent, kind, subject)
     for t in tasks:
-        if t["key"] == key and t["status"] in ("open", "running", "awaiting_approval"):
+        if t["status"] not in ("open", "running", "awaiting_approval"):
+            continue
+        if t["key"] == key and t["to"] == to_agent and t["kind"] == kind:
+            return t, False
+        if t["to"] == to_agent and t["kind"] == kind and _same_issue(subject, t["subject"]):
             return t, False
     t = {"id": "T-" + key + "-" + str(int(time.time())), "key": key, "to": to_agent, "from": from_agent,
          "kind": kind, "subject": subject, "payload": payload or {}, "priority": priority,
