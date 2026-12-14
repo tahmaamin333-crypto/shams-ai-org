@@ -1,0 +1,7 @@
+{"ts": "2026-12-14T08:17:58Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 80744, "tokens": 4011}
+{"ts": "2026-12-14T08:17:58Z", "agent": "ceo", "event": "task_created", "task": "T-3f3e0cd0f2a5-1797236278", "to": "database_manager", "kind": "handoff"}
+{"ts": "2026-12-14T08:17:58Z", "agent": "ceo", "event": "task_done", "task": "T-49d2c31791ce-1797191286", "severity": "warn"}
+{"ts": "2026-12-14T08:19:53Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 93066, "tokens": 2678}
+{"ts": "2026-12-14T08:19:53Z", "agent": "ceo", "event": "task_done", "task": "T-eea1a3b2e913-1797191360", "severity": "warn"}
+{"ts": "2026-12-14T08:21:27Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 80238, "tokens": 2868}
+{"ts": "2026-12-14T08:21:27Z", "agent": "ceo", "event": "task_done", "task": "T-6e51012d0317-1797191379", "severity": "critical"}
