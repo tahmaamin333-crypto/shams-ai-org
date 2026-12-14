@@ -674,10 +674,13 @@
       "evidence_from": "website_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-11T21:49:13Z",
-    "updated": "2026-12-11T21:49:13Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-527cbaf1ceb3-1796935409",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-a08eee3c8b81-1797025753",
@@ -747,10 +750,13 @@
       "evidence_from": "website_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-11T21:51:10Z",
-    "updated": "2026-12-11T21:51:10Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-527cbaf1ceb3-1796935409",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-2eaf4590e29e-1797025870",
@@ -976,10 +982,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-11T21:54:54Z",
-    "updated": "2026-12-11T21:54:54Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-ca3986f6288b-1797026094",
@@ -1021,10 +1030,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-11T21:55:59Z",
-    "updated": "2026-12-11T21:55:59Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-859ba6594127-1797026159",
@@ -1122,10 +1134,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-11T21:58:22Z",
-    "updated": "2026-12-11T21:58:22Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-2d3fb9d42c4a-1797026302",
@@ -1211,10 +1226,13 @@
       "evidence_from": "website_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:33:39Z",
-    "updated": "2026-12-12T20:33:39Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-d7351b19b273-1797107654",
@@ -1285,10 +1303,13 @@
       "evidence_from": "security_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:36:33Z",
-    "updated": "2026-12-12T20:36:33Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-fb934592ba1d-1797107852",
@@ -1302,10 +1323,13 @@
       "evidence_from": "performance_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:37:32Z",
-    "updated": "2026-12-12T20:37:32Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-c29b74dc3440-1797107918",
@@ -1319,10 +1343,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:38:38Z",
-    "updated": "2026-12-12T20:38:38Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-ae22a1fb0640-1797108030",
@@ -1336,10 +1363,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:40:30Z",
-    "updated": "2026-12-12T20:40:30Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-c906ae8c8c62-1797108030",
@@ -1382,10 +1412,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:41:31Z",
-    "updated": "2026-12-12T20:41:31Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-26e7958ff400-1797108091",
@@ -1428,10 +1461,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:42:37Z",
-    "updated": "2026-12-12T20:42:37Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-ed9241ce2795-1797108157",
@@ -1445,10 +1481,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:42:37Z",
-    "updated": "2026-12-12T20:42:37Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-4ee72cd49518-1797108202",
@@ -1462,10 +1501,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:43:22Z",
-    "updated": "2026-12-12T20:43:22Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-42cb24a4eced-1797108202",
@@ -1479,10 +1521,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-12T20:43:22Z",
-    "updated": "2026-12-12T20:43:22Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-c3636cbd183e-1797108269",
@@ -1541,10 +1586,13 @@
       "evidence_from": "website_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:47:07Z",
-    "updated": "2026-12-13T19:47:07Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-f820afa197f9-1797191241",
@@ -1558,10 +1606,13 @@
       "evidence_from": "website_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:47:21Z",
-    "updated": "2026-12-13T19:47:21Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-ef90a1e12ae9-1797191262",
@@ -1575,10 +1626,13 @@
       "evidence_from": "website_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:47:42Z",
-    "updated": "2026-12-13T19:47:42Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-a8e2c2a5d33f-1797191270",
@@ -1638,10 +1692,13 @@
       "evidence_from": "security_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:48:38Z",
-    "updated": "2026-12-13T19:48:38Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-af77447577d6-1797191343",
@@ -1655,10 +1712,13 @@
       "evidence_from": "performance_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:49:03Z",
-    "updated": "2026-12-13T19:49:03Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-83b37086540e-1797191360",
@@ -1672,10 +1732,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:49:20Z",
-    "updated": "2026-12-13T19:49:20Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-eea1a3b2e913-1797191360",
@@ -1706,10 +1769,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:49:39Z",
-    "updated": "2026-12-13T19:49:39Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-6e51012d0317-1797191379",
@@ -1740,10 +1806,13 @@
       "evidence_from": "qa_engineer"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:49:59Z",
-    "updated": "2026-12-13T19:49:59Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-69d2780d5f37-1797191435",
@@ -1791,10 +1860,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:51:11Z",
-    "updated": "2026-12-13T19:51:11Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-544fa774ec4e-1797191471",
@@ -1825,10 +1897,13 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:52:01Z",
-    "updated": "2026-12-13T19:52:01Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-81a40e58dc24-1797026080",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   },
   {
     "id": "T-cfb764ac2df7-1797191521",
@@ -1842,9 +1917,12 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "canceled",
     "created": "2026-12-13T19:52:01Z",
-    "updated": "2026-12-13T19:52:01Z",
-    "result": null
+    "updated": "2026-12-14T08:15:13Z",
+    "result": {
+      "note": "closed as obsolete duplicate of T-acec1eeb2869-1797107568",
+      "summary": "اتقفلت: النموذج شغال، والموقع المستهدف اتحدد في إعدادات الفريق."
+    }
   }
 ]
