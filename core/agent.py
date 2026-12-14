@@ -54,7 +54,7 @@ SYSTEM = ("You are {name} ({name_ar}) on the AI team that manages the solar comp
           "Base every finding only on the evidence given. If evidence is missing, say so. "
           "Reply as JSON: {{\"summary\": str, \"findings\": [str], \"severity\": \"ok|warn|critical\", "
           "\"handoffs\": [{{\"to\": agent_id, \"subject\": str, \"detail\": str}}], "
-          "\"needs_approval\": [{{\"action\": str, \"summary\": str}}]}}. Allowed handoff targets: {targets}.")
+          "\"needs_approval\": [{{\"action\": str, \"summary\": str}}]}}. Allowed handoff targets: {targets}. ""Site scope and known facts: {site_notes} ""Never create a handoff for an issue that already has an open task with the same subject.")
 
 
 def run_agent(agent_id, transport=None, max_tasks=3):
@@ -79,10 +79,14 @@ def run_agent(agent_id, transport=None, max_tasks=3):
             except Exception as e:
                 evidence[fn.__name__] = {"error": type(e).__name__}
         mem = [m["text"] for m in store.recall(agent_id, 5)]
+        open_all = [{"to": x["to"], "subject": x["subject"]}
+                    for x in store.all_tasks() if x["status"] == "open"][:30]
         prompt = json.dumps({"task": {k: t[k] for k in ("kind", "subject", "payload")}, "evidence": evidence,
+                             "open_tasks_already_known": open_all,
                              "recent_memory": mem}, ensure_ascii=False)[:20000]
         system = SYSTEM.format(name=a["name"], name_ar=a["name_ar"], mission=a["mission"],
-                               goals="; ".join(a["goals"]), targets=", ".join(a["handoff_to"]))
+                               goals="; ".join(a["goals"]), targets=", ".join(a["handoff_to"]),
+                               site_notes=site.get("notes", ""))
         try:
             r = llm.generate(prompt, agent=agent_id, tier=a["tier"], system=system, json_mode=True, transport=transport)
             res = json.loads(r["text"])
