@@ -5,3 +5,23 @@
 {"ts": "2026-12-14T08:19:53Z", "agent": "ceo", "event": "task_done", "task": "T-eea1a3b2e913-1797191360", "severity": "warn"}
 {"ts": "2026-12-14T08:21:27Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 80238, "tokens": 2868}
 {"ts": "2026-12-14T08:21:27Z", "agent": "ceo", "event": "task_done", "task": "T-6e51012d0317-1797191379", "severity": "critical"}
+{"ts": "2026-12-14T22:08:23Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 53539, "tokens": 2218}
+{"ts": "2026-12-14T22:08:23Z", "agent": "website_manager", "event": "task_done", "task": "T-81a40e58dc24-1797026080", "severity": "warn"}
+{"ts": "2026-12-14T22:09:27Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 63810, "tokens": 2805}
+{"ts": "2026-12-14T22:09:27Z", "agent": "website_manager", "event": "task_done", "task": "T-69d2780d5f37-1797191435", "severity": "warn"}
+{"ts": "2026-12-14T22:09:44Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 17477, "tokens": 2056}
+{"ts": "2026-12-14T22:09:44Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-14T22:10:14Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 29633, "tokens": 2421}
+{"ts": "2026-12-14T22:10:14Z", "agent": "database_manager", "event": "task_done", "task": "T-3f3e0cd0f2a5-1797236278", "severity": "warn"}
+{"ts": "2026-12-14T22:11:20Z", "agent": "security_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 42116, "tokens": 1698}
+{"ts": "2026-12-14T22:11:20Z", "agent": "security_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-14T22:11:57Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 36153, "tokens": 1918}
+{"ts": "2026-12-14T22:11:57Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-14T22:12:52Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 46246, "tokens": 2646}
+{"ts": "2026-12-14T22:12:52Z", "agent": "qa_engineer", "event": "task_done", "task": "T-acec1eeb2869-1797107568", "severity": "warn"}
+{"ts": "2026-12-14T22:13:53Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 60492, "tokens": 2851}
+{"ts": "2026-12-14T22:13:53Z", "agent": "qa_engineer", "event": "task_done", "task": "T-eaf90e566d73-1797108269", "severity": "warn"}
+{"ts": "2026-12-14T22:14:26Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 29464, "tokens": 2960}
+{"ts": "2026-12-14T22:14:26Z", "agent": "qa_engineer", "event": "task_done", "task": "T-f220e4546207-1797191436", "severity": "warn"}
+{"ts": "2026-12-14T22:15:25Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 45006, "tokens": 1973}
+{"ts": "2026-12-14T22:15:25Z", "agent": "ceo", "event": "task_done", "task": null, "severity": "warn"}
