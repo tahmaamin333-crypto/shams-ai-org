@@ -1,0 +1,10 @@
+{"ts": "2026-12-15T00:00:05Z", "agent": "content_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 38875, "tokens": 1647}
+{"ts": "2026-12-15T00:00:05Z", "agent": "content_manager", "event": "task_done", "task": "T-527cbaf1ceb3-1796935409", "severity": "ok"}
+{"ts": "2026-12-15T00:00:49Z", "agent": "seo_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 28834, "tokens": 1428}
+{"ts": "2026-12-15T00:00:49Z", "agent": "seo_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-15T00:01:51Z", "agent": "marketing_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 42857, "tokens": 1631}
+{"ts": "2026-12-15T00:01:51Z", "agent": "marketing_manager", "event": "task_created", "task": "T-d15242389736-1797292911", "to": "analytics_manager", "kind": "handoff"}
+{"ts": "2026-12-15T00:01:51Z", "agent": "marketing_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-15T00:02:16Z", "agent": "analytics_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 25344, "tokens": 1480}
+{"ts": "2026-12-15T00:02:16Z", "agent": "analytics_manager", "event": "task_created", "task": "T-cb06684ae48a-1797292936", "to": "marketing_manager", "kind": "handoff"}
+{"ts": "2026-12-15T00:02:16Z", "agent": "analytics_manager", "event": "task_done", "task": "T-d15242389736-1797292911", "severity": "warn"}
