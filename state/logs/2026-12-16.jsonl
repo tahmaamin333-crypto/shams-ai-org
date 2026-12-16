@@ -1,0 +1,15 @@
+{"ts": "2026-12-16T00:58:17Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 40263, "tokens": 1766}
+{"ts": "2026-12-16T00:58:17Z", "agent": "website_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-16T00:59:27Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 69722, "tokens": 1314}
+{"ts": "2026-12-16T00:59:27Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-16T01:00:41Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 74348, "tokens": 1367}
+{"ts": "2026-12-16T01:00:41Z", "agent": "database_manager", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2026-12-16T01:04:14Z", "agent": "security_engineer", "event": "llm_failed", "errors": ["gemini-2.0-pro:HTTP404", "gemini-1.5-pro:HTTP404", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:TimeoutError", "gemini-2.5-flash:HTTP404", "gemini-2.0-flash:HTTP404", "gemini-1.5-flash:HTTP404"]}
+{"ts": "2026-12-16T01:04:14Z", "agent": "security_engineer", "event": "task_failed", "error": "all models failed: gemini-2.0-pro:HTTP404, gemini-1.5-pro:HTTP404, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:TimeoutError, gemini-2.5-flash:HTTP404, gemini-2.0-flas"}
+{"ts": "2026-12-16T01:06:03Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 102848, "tokens": 1972}
+{"ts": "2026-12-16T01:06:03Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-16T01:06:53Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 49789, "tokens": 2270}
+{"ts": "2026-12-16T01:06:53Z", "agent": "qa_engineer", "event": "task_created", "task": "T-81d757c495d2-1797383213", "to": "ceo", "kind": "handoff"}
+{"ts": "2026-12-16T01:06:53Z", "agent": "qa_engineer", "event": "task_done", "task": "T-544fa774ec4e-1797191471", "severity": "warn"}
+{"ts": "2026-12-16T01:09:28Z", "agent": "ceo", "event": "llm_failed", "errors": ["gemini-2.0-pro:HTTP404", "gemini-1.5-pro:HTTP404", "gemini-flash-latest:HTTP503", "gemini-flash-latest:TimeoutError", "gemini-flash-latest:HTTP503", "gemini-2.5-flash:HTTP404", "gemini-2.0-flash:HTTP404", "gemini-1.5-flash:HTTP404"]}
+{"ts": "2026-12-16T01:09:28Z", "agent": "ceo", "event": "task_failed", "error": "all models failed: gemini-2.0-pro:HTTP404, gemini-1.5-pro:HTTP404, gemini-flash-latest:HTTP503, gemini-flash-latest:TimeoutError, gemini-flash-latest:HTTP503, gemini-2.5-flash:HTTP404, gemini-2.0-flas"}
