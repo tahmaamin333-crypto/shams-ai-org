@@ -12,3 +12,6 @@
 {"ts": "2026-12-19T10:42:58Z", "agent": "qa_engineer", "event": "task_failed", "error": "all models failed: gemini-2.0-flash:HTTP404, gemini-1.5-flash:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-2.5-pro:HTTP404, gemini-2.0-pro:HTTP404, "}
 {"ts": "2026-12-19T10:45:33Z", "agent": "ceo", "event": "llm_failed", "errors": ["gemini-2.0-pro:HTTP404", "gemini-1.5-pro:HTTP404", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:TimeoutError", "gemini-2.5-flash:HTTP404", "gemini-2.0-flash:HTTP404", "gemini-1.5-flash:HTTP404"]}
 {"ts": "2026-12-19T10:45:33Z", "agent": "ceo", "event": "task_failed", "error": "all models failed: gemini-2.0-pro:HTTP404, gemini-1.5-pro:HTTP404, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:TimeoutError, gemini-2.5-flash:HTTP404, gemini-2.0-flas"}
+{"ts": "2026-12-19T19:19:12Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 60632, "tokens": 1802}
+{"ts": "2026-12-19T19:19:12Z", "agent": "ceo", "event": "task_created", "task": "T-dcf58f247abe-1797707952", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-19T19:19:12Z", "agent": "ceo", "event": "task_done", "task": null, "severity": "warn"}

@@ -2134,5 +2134,22 @@
     "result": {
       "error": "all models failed: gemini-2.0-pro:HTTP404, gemini-1.5-pro:HTTP404, gemini-flash-latest:HTTP503, gemini-flash-latest:TimeoutError, gemini-flash-latest:HTTP503, gemini-2.5-flash:HTTP404, gemini-2.0-flas"
     }
+  },
+  {
+    "id": "T-dcf58f247abe-1797707952",
+    "key": "dcf58f247abe",
+    "to": "qa_engineer",
+    "from": "ceo",
+    "kind": "handoff",
+    "subject": "فحص وتوثيق سبب فشل المهمة الأخيرة",
+    "payload": {
+      "detail": "ارتفع إجمالي المهام الفاشلة في النظام إلى 7 مهام؛ يُرجى فحص سجلات التنفيذ الأخيرة وتحديد سبب الفشل وتقديم تقرير موجز لتصحيح المسار.",
+      "evidence_from": "ceo"
+    },
+    "priority": 3,
+    "status": "open",
+    "created": "2026-12-19T19:19:12Z",
+    "updated": "2026-12-19T19:19:12Z",
+    "result": null
   }
 ]
