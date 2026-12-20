@@ -1,0 +1,16 @@
+{"ts": "2026-12-20T10:39:55Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 28198, "tokens": 1480}
+{"ts": "2026-12-20T10:39:55Z", "agent": "website_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-20T10:41:35Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 87266, "tokens": 1399}
+{"ts": "2026-12-20T10:41:35Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-20T10:42:29Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 54452, "tokens": 1588}
+{"ts": "2026-12-20T10:42:29Z", "agent": "database_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-20T10:45:00Z", "agent": "security_engineer", "event": "llm_failed", "errors": ["gemini-2.5-pro:HTTP404", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-flash-latest:TimeoutError", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-2.5-flash:HTTP404"]}
+{"ts": "2026-12-20T10:45:00Z", "agent": "security_engineer", "event": "task_failed", "error": "all models failed: gemini-2.5-pro:HTTP404, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-flash-latest:TimeoutError, gemini-flash-latest:HTTP503, gemini-flash-"}
+{"ts": "2026-12-20T10:46:30Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 88652, "tokens": 1850}
+{"ts": "2026-12-20T10:46:30Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-20T10:48:17Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 101109, "tokens": 2058}
+{"ts": "2026-12-20T10:48:17Z", "agent": "qa_engineer", "event": "task_created", "task": "T-ad590d81e954-1797763697", "to": "ceo", "kind": "handoff"}
+{"ts": "2026-12-20T10:48:17Z", "agent": "qa_engineer", "event": "task_done", "task": "T-dcf58f247abe-1797707952", "severity": "warn"}
+{"ts": "2026-12-20T10:49:46Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 75200, "tokens": 3160}
+{"ts": "2026-12-20T10:49:46Z", "agent": "ceo", "event": "task_created", "task": "T-eb71eaf35835-1797763786", "to": "qa_engineer", "kind": "handoff"}
+{"ts": "2026-12-20T10:49:46Z", "agent": "ceo", "event": "task_done", "task": "T-ad590d81e954-1797763697", "severity": "warn"}
