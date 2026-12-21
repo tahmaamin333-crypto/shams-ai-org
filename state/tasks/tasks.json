@@ -2111,10 +2111,12 @@
       "evidence_from": "analytics_manager"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-15T00:02:16Z",
-    "updated": "2026-12-15T00:02:16Z",
-    "result": null
+    "updated": "2026-12-21T13:58:04Z",
+    "result": {
+      "error": "all models failed: gemini-flash-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pr"
+    }
   },
   {
     "id": "T-81d757c495d2-1797383213",
