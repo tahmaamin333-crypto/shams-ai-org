@@ -2206,9 +2206,11 @@
       "evidence_from": "ceo"
     },
     "priority": 3,
-    "status": "open",
+    "status": "failed",
     "created": "2026-12-20T10:49:46Z",
-    "updated": "2026-12-20T10:49:46Z",
-    "result": null
+    "updated": "2026-12-22T12:41:54Z",
+    "result": {
+      "error": "all models failed: gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-flash-late"
+    }
   }
 ]
