@@ -23,15 +23,17 @@ jobs:
             on|true|1|yes) ACT=on ;;
             *) ACT=off ;;
           esac
+          git config user.name "shams-ai-org"
+          git config user.email "actions@users.noreply.github.com"
           if [ "$ACT" = "on" ]; then
             date -u +"stopped by ${{ github.actor }} at %FT%TZ" > state/KILL_SWITCH
+            # -f عشان لو state/.gitignore بيتجاهل الملف، لازم يتسجّل مع إنه موجود
+            git add -f state/KILL_SWITCH
             echo "kill switch ON — كل الوكلاء هيتوقفوا"
           else
             rm -f state/KILL_SWITCH
+            git add -A state
             echo "kill switch OFF — الوكلاء رجعوا يشتغلوا"
           fi
-          git config user.name "shams-ai-org"
-          git config user.email "actions@users.noreply.github.com"
-          git add -A state
           git diff --cached --quiet || git commit -m "kill switch $ACT by ${{ github.actor }}"
           git push
