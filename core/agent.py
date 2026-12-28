@@ -57,7 +57,7 @@ SYSTEM = ("You are {name} ({name_ar}) on the AI team that manages the solar comp
           "\"needs_approval\": [{{\"action\": str, \"summary\": str}}]}}. Allowed handoff targets: {targets}. ""Site scope and known facts: {site_notes} ""Never create a handoff for an issue that already has an open task with the same subject.")
 
 
-def run_agent(agent_id, transport=None, max_tasks=3):
+def run_agent(agent_id, transport=None, max_tasks=1):
     site, agents = profiles()
     a = agents[agent_id]
     guard.check(agent_id, "run_agent")
