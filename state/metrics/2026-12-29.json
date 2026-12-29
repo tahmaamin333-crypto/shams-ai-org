@@ -1,6 +1,6 @@
 {
-  "llm_calls": 6,
-  "gemini_tokens": 9306,
-  "tasks_done": 6,
-  "tasks_failed": 1
+  "llm_calls": 8,
+  "gemini_tokens": 12194,
+  "tasks_done": 8,
+  "tasks_failed": 6
 }
