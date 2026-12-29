@@ -1,0 +1,14 @@
+{"ts": "2026-12-29T09:20:58Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 12693, "tokens": 1448}
+{"ts": "2026-12-29T09:20:58Z", "agent": "website_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-29T09:21:39Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 41615, "tokens": 1358}
+{"ts": "2026-12-29T09:21:40Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-29T09:21:50Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 10007, "tokens": 1415}
+{"ts": "2026-12-29T09:21:50Z", "agent": "database_manager", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2026-12-29T09:25:06Z", "agent": "security_engineer", "event": "llm_failed", "errors": ["gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429"]}
+{"ts": "2026-12-29T09:25:06Z", "agent": "security_engineer", "event": "task_failed", "error": "all models failed: gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-pro-latest:HTTP429, gemini-pr"}
+{"ts": "2026-12-29T09:27:19Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 112013, "tokens": 1980}
+{"ts": "2026-12-29T09:27:19Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-29T09:29:05Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 100512, "tokens": 1474}
+{"ts": "2026-12-29T09:29:05Z", "agent": "qa_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2026-12-29T09:31:23Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 118085, "tokens": 1631}
+{"ts": "2026-12-29T09:31:23Z", "agent": "ceo", "event": "task_done", "task": null, "severity": "ok"}
