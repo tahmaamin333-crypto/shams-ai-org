@@ -17,7 +17,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,6 +37,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/run_agent.py "${{ steps.t.outputs.target }}" | tee run.json
       - name: Commit state
+        if: always()
         run: |
           git config user.name "shams-ai-org"
           git config user.email "actions@users.noreply.github.com"
