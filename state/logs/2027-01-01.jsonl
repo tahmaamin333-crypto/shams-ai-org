@@ -12,3 +12,17 @@
 {"ts": "2027-01-01T16:53:13Z", "agent": "qa_engineer", "event": "task_done", "task": null, "severity": "ok"}
 {"ts": "2027-01-01T16:59:37Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 108119, "tokens": 1292}
 {"ts": "2027-01-01T16:59:37Z", "agent": "ceo", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T20:44:23Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 71787, "tokens": 1308}
+{"ts": "2027-01-01T20:44:23Z", "agent": "website_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T20:45:08Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 45132, "tokens": 1262}
+{"ts": "2027-01-01T20:45:08Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T20:45:13Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 5249, "tokens": 1332}
+{"ts": "2027-01-01T20:45:13Z", "agent": "database_manager", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2027-01-01T20:46:51Z", "agent": "security_engineer", "event": "llm_failed", "errors": ["gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429"]}
+{"ts": "2027-01-01T20:46:51Z", "agent": "security_engineer", "event": "task_failed", "error": "all models failed: gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pr"}
+{"ts": "2027-01-01T20:46:58Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 5478, "tokens": 1613}
+{"ts": "2027-01-01T20:46:58Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T20:47:05Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 7246, "tokens": 1849}
+{"ts": "2027-01-01T20:47:05Z", "agent": "qa_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T20:47:40Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 15052, "tokens": 1317}
+{"ts": "2027-01-01T20:47:40Z", "agent": "ceo", "event": "task_done", "task": null, "severity": "ok"}
