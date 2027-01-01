@@ -1,0 +1,14 @@
+{"ts": "2027-01-01T16:51:15Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 4056, "tokens": 1233}
+{"ts": "2027-01-01T16:51:15Z", "agent": "website_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T16:51:19Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 4270, "tokens": 1229}
+{"ts": "2027-01-01T16:51:19Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T16:51:25Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 5496, "tokens": 1320}
+{"ts": "2027-01-01T16:51:25Z", "agent": "database_manager", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2027-01-01T16:52:05Z", "agent": "security_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 26145, "tokens": 1445}
+{"ts": "2027-01-01T16:52:05Z", "agent": "security_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T16:52:19Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 13908, "tokens": 1620}
+{"ts": "2027-01-01T16:52:19Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T16:53:13Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 53601, "tokens": 1375}
+{"ts": "2027-01-01T16:53:13Z", "agent": "qa_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-01T16:59:37Z", "agent": "ceo", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 108119, "tokens": 1292}
+{"ts": "2027-01-01T16:59:37Z", "agent": "ceo", "event": "task_done", "task": null, "severity": "ok"}
