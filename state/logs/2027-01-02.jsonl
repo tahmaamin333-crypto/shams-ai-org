@@ -1,0 +1,14 @@
+{"ts": "2027-01-02T15:40:29Z", "agent": "website_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 105482, "tokens": 1312}
+{"ts": "2027-01-02T15:40:29Z", "agent": "website_manager", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-02T15:44:05Z", "agent": "customer_service", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 94158, "tokens": 1286}
+{"ts": "2027-01-02T15:44:05Z", "agent": "customer_service", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-02T15:44:46Z", "agent": "database_manager", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 26802, "tokens": 1318}
+{"ts": "2027-01-02T15:44:46Z", "agent": "database_manager", "event": "task_done", "task": null, "severity": "warn"}
+{"ts": "2027-01-02T15:47:18Z", "agent": "security_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 11393, "tokens": 1510}
+{"ts": "2027-01-02T15:47:18Z", "agent": "security_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-02T15:48:00Z", "agent": "performance_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 38066, "tokens": 1503}
+{"ts": "2027-01-02T15:48:00Z", "agent": "performance_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-02T15:49:48Z", "agent": "qa_engineer", "event": "llm_ok", "model": "gemini-flash-latest", "ms": 65061, "tokens": 1465}
+{"ts": "2027-01-02T15:49:48Z", "agent": "qa_engineer", "event": "task_done", "task": null, "severity": "ok"}
+{"ts": "2027-01-02T15:51:01Z", "agent": "ceo", "event": "llm_failed", "errors": ["gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP503", "gemini-flash-latest:HTTP429", "gemini-flash-latest:HTTP429", "gemini-flash-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429", "gemini-pro-latest:HTTP429"]}
+{"ts": "2027-01-02T15:51:01Z", "agent": "ceo", "event": "task_failed", "error": "all models failed: gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP503, gemini-flash-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-flash-latest:HTTP429, gemini-pro-latest:HTTP429, gemini-pr"}
